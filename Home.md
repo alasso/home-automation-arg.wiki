@@ -1,4 +1,4 @@
-# Welcome to the home-automation-arg wiki!
+# Bienvenido al wiki de home-automation-arg !
 
 Primero me gustaría buscar información y arquitecturas previas para no reinventar la rueda.
 
